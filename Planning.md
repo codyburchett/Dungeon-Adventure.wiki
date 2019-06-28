@@ -4,10 +4,19 @@ I have been tasked with planning, testing and developing a computer game using a
 
 Inputs:
 
+Player's name, number of lives, stop and start button, ability to move character up, down, left, right and ability to start and stop music. 
+
 Outputs:
+
+Display players name, score and number of lives remaining, enemies moving left and right, and player moving up, down, left and right.
 
 Variables:
 
+Both lives and score as an integer, area as a rectangle and player as a bitmap.
+
 Processing: 
+
+The program needs to move the enemies across either side of the panel from left to right. The program needs to check for collisions between the player and the enemies, and whether the enemies have passed through the player, hit the edge of the screen and updated the score and lives appropriately. If a certain score is reached, the enemy speeds increase. Another timer will be used to animate the enemies, and another to animate the player. The program also needs to check for a key down event to see whether the up, down, left or right arrow key was pressed, to move the player. There will also be a key up event to allow for smooth movement.
+
 
 
