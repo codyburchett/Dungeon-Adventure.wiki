@@ -20,3 +20,25 @@ The program needs to move the enemies across either side of the panel from left 
 
 Psuedocode:
 
+Display initial screen
+Declare variables to be used
+Display instructions
+Enter player name
+Enter number of lives
+When user clicks "start" enable timers to start the game
+Repeat
+Move enemies across the screen
+Move player left, right, up or down in response to the arrow keys
+
+If a missile reaches the right of the screen then:
+* Place missile back on the left of the screen
+* Increase score by 1
+* Display the score
+
+If a missile hits the player’s character then
+* Decrease lives by 1
+* Display the score.
+
+If lives reach 0 then display game over screen
+
+
