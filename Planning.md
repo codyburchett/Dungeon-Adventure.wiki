@@ -38,7 +38,7 @@ Move enemies across the screen
 
 Move player left, right, up or down in response to the arrow keys
 
-If a missile reaches the right of the screen then:
+If a missile reaches the right of the screen then
 * Place missile back on the left of the screen
 * Increase score by 1
 * Display the score
