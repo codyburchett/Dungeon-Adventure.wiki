@@ -6,6 +6,10 @@ I have tasked with create a simple game for an audience of 7 year olds. I will p
 
 When creating my game I first need to create my characters. The enemy in my game will be known as "skeleton" in the game code and the player’s character will be known as the "knight" as these will represent the characters in my game. First my program will need a timer to move the enemy across the screen towards the player. My program will then need to check for collisions between the knight and skeleton, if the enemy hits the player it will result in the player losing a life and the game will update the lives as appropriate. If an enemy is to pass the player leaving the game area the player will be rewarded with a point for avoiding the enemy. The players score will then be increased by one and the enemy will be reset.
 
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_Layout.PNG)
+
+By trying to keep to an atheistic minimalist design I have chosen to change the layout of my game by moving the player lives and score to the top right corner of the panel giving my game a sleeker look. I then plan to have the start and stop button located in the top left corner of the panel. This will be how my games layout looks for now but it may change as I further develop and add to my game.
+
 When it comes to moving my character my program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. (This will enable smooth movement using the arrow keys.) This is what I plan do to: (note: all lines of code that begin with two slashes // means the that code will contain comments)
 
 Set up (initialization)
@@ -65,7 +69,6 @@ Display “Game Over”
 
 Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. Here is my games layout:
 
-![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_Layout.PNG)
 
 
 
