@@ -77,6 +77,9 @@ Here is the draw knight code for the knight class:
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightClass.PNG)
 
+And the from code:
+
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_FormDrawing.PNG)
 
 
 
