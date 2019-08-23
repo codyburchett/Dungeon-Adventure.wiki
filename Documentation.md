@@ -104,7 +104,7 @@ The next step is to move my character around the screen, unlike the CSharp Dodge
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightFormMovement.PNG)
 
-I then need to add this code into the Knights class and repeat it for the other directions
+I then need to add this code into the Knights class and repeat it for the other directions to prevent my Knight from leaving the game panel
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightClass2.PNG)
 
