@@ -8,7 +8,7 @@ When creating my game I first need to create my characters. The enemy in my game
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_Layout.PNG)
 
-By trying to keep to an atheistic minimalist design I have chosen to change the layout of my game by moving the player lives and score to the top right corner of the panel giving my game a sleeker look. I then plan to have the start and stop button located in the top left corner of the panel. This will be how my games layout looks for now but it may change as I further develop and add to my game.
+By trying to keep to an atheistic minimalist design I have chosen to change the layout of my game. I plan to move the player lives and score to the top right corner of the panel giving my game a sleeker look. I then plan to have the start and stop button located in the top left corner of the panel. This live leave everything along one bar giving it a sleek look. This will be how my games layout looks for now but it may change as I further develop and add to my game.
 
 When it comes to moving my character my program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. (This will enable smooth movement using the arrow keys.) This is what I plan do to: (note: all lines of code that begin with two slashes // means the that code will contain comments)
 
@@ -67,15 +67,15 @@ If lives =0 Then
 Stop the game //stop timers
 Display “Game Over”
 
-Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. Here is my games layout:
+Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. 
 
+I have created two classes to draw my images into the game one for the player "Knight.cs" and one for the enemy "Skeleton.cs" Firstly I will draw my skeleton with this code below:
 
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_SkeletonClass.PNG)
 
+Here is the draw knight code for the knight class:
 
-
-
-
-
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightClass.PNG)
 
 
 
