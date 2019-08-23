@@ -4,41 +4,84 @@ I have tasked with create a simple game for an audience of 7 year olds. I will p
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/master/DungeonAdventure_Design.PNG)
 
-When creating my game I first need to create my characters. The enemy in my game will be known as "skeleton" in the game code and the player’s character will be known as the "knight" as these will represent the characters in my game. First my program will need a timer to move the enemy across the screen towards the player. My program will then need to check for collisions between the knight and skeleton, if the enemy hits the player it will result in the player losing a life and the game will update the lives as appropriate. If an enemy is to pass the player leaving the game area the player will be rewarded with a point for avoiding the enemy. The players score will then be increased by one and the enemy will be reset. I have written out my plan in the planning page and am now ready to begin.Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. 
+When creating my game I first need to create my characters. The enemy in my game will be known as "skeleton" in the game code and the player’s character will be known as the "knight" as these will represent the characters in my game. First my program will need a timer to move the enemy across the screen towards the player. My program will then need to check for collisions between the knight and skeleton, if the enemy hits the player it will result in the player losing a life and the game will update the lives as appropriate. If an enemy is to pass the player leaving the game area the player will be rewarded with a point for avoiding the enemy. The players score will then be increased by one and the enemy will be reset.
 
-I have created two classes, one for the player and one for the enemy. "Skeleton.cs" and "Knight.cs" This is where I will draw the images for my game. Firstly I will draw the enemy. To do this I added this code into the Skeleton class:
+When it comes to moving my character my program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. (This will enable smooth movement using the arrow keys.) This is what I plan do to: (note: all lines of code that begin with two slashes // means the that code will contain comments)
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Drawing;
-using System.Threading.Tasks;
+Set up (initialization)
+//Declare the variables to be used
+Graphics object: g needed to draw on
+Image: knight, Cyclopes
+Integers: score, lives
+Integers: x, y (position of a Rectangle containing Skeleton image); width (of rectangle), height (of rectangle)
 
-namespace frmDungeonAdventure
-{
-    class Skeleton
-    {
-        // declare fields to use in the class
-        public int x, y, width, height;//variables for the rectangle
-        public Image skeletonImage;//variable for the skeleton's image
-        public Rectangle skeletonRec;//variable for a rectangle to place our image in
-        public int score;
-        //Create a constructor (initialises the values of the fields)
-        public Skeleton(int spacing)
-        {
-            x = 10;
-            y = spacing;
-            width = 32;
-            height = 38;
-            skeletonImage = Image.FromFile("Skeleton.png");
-            skeletonRec = new Rectangle(x, y, width, height);
-        }
-        // Methods for the skeleton class
-        public void drawSkeleton(Graphics g)
-        {
-            skeletonRec = new Rectangle(x, y, width, height);
-            g.DrawImage(skeletonImage, skeletonRec);
-        }
+//Set up Image and Rectangle objects 
+Knight
+            
+On Startup (When Form Loads)
+Display the instructions for game starts
+Display lives 
+
+Start (MnuStart)
+Set score to 0
+Enable the timers to start the game
+
+Paint (PnlGame_Paint)
+Draw the Skeleton in PnlGame
+Draw the knight 
+
+Timer (TmrSkeleton)
+//code in here is repeated every tick of the timer
+// Move Cyclopes randomly across the screen
+Add a random number to each Skeleton X value (area.X)
+Redraw PnlGame
+If a Skeleton reaches the end of the screen then	
+Add 1 to the Score
+Place Skeleton back at the start of PnlGame
+End if lives = 0
+
+Timer for Knight (TmrKnight)
+If left arrow is pressed then move knight 5 to the left
+If knight is too close to left of PnlGame Then
+Keep knight in Game Area
+
+If right arrow is pressed then move knight 5 to the right
+If knight is too close to right of PnlGame Then
+Keep knight in Game Area
+
+If up arrow is pressed then move knight 5 to the top
+If knight is too close to top of PnlGame Then
+Keep knight in Game Area
+
+If down arrow is pressed then move knight 5 to the bottom
+If knight is too close to bottom of PnlGame Then
+Keep knight in Game Area
+
+If a Skeleton hits the knight then
+Remove a life
+If lives =0 Then
+Stop the game //stop timers
+Display “Game Over”
+
+Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The next step is to move the skeleton across the game panel, to do this I need to add a timer to the form called TmrSkeleton, my plan is to move the enemy’s across the game panel at a random speed and to increase the speed as the player progresses I have set the interval property of the timer to 100ms and enabled the timer (Enabled = true) I now need double click the timer and add the appropriate code to the TmrSkeleton tick event. But first to make the enemy move across the panel at a random speed I need to declare the variable speed in the declarations. (I also need to make sure once the enemy reaches the end it gets placed back at the start)
+
+
+
+
 
 
