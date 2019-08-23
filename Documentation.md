@@ -77,7 +77,7 @@ Here is the draw knight code for the knight class:
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightClass.PNG)
 
-And the from code:
+And the from code. Now if I run my program we can see both the knight and skeleton located on the game panel
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_FormDrawing.PNG)
 
