@@ -108,8 +108,82 @@ I then need to add this code into the Knights class and repeat it for the other 
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightClass2.PNG)
 
+After running my game and trying to exit the left side of my game panel my knight is bounced away, it is a success! I now need to repeat the code for the right, top and bottom of my game panel so the knight cannot pass the end of the panel.
+
+My next step is to implement the use of lives and score, I need to make the declarations, declaring score and lives. As said before my plan is that when the knight successfully passes the enemy, a point will be added to the players score when the enemy reaches the end of the game panel, to do this I must simply add this line of code to the TmrSkeleton tick event:
+
+score += 1; //add 1 to score
+
+LblScore.Text = score.ToString(); //display score on form
+
+If the knight is hit by an enemy I want the knight to loss a life, and when the player is out of live I want to display a message, so to implement the use of live I need to add this code:
+
+* private void checkLives()
+*         {
+*             if (lives == 0)
+*             {
+*                 tmrSkeleton.Enabled = false;
+*                 tmrKnight.Enabled = false;
+*                 pictureBox1.Image = Image.FromFile("GameOver.png");
+*                 System.Media.SoundPlayer player = new System.Media.SoundPlayer("laugh.wav");
+*                 player.Play();
+*                 MessageBox.Show("Game Over");
+*                 
+
+*             }
+*         }
+
+I have also decided to display an image through the use of a picture box when the player dies. I have created a custom skull with the banner "Game Over". When the player dies they will also hear a spooky evil skeleton laugh.
+
+Now if an enemy hits the knight the lives are reduced by 1 and the skeleton is reset, if live = 0 then the game stops.
+Right now, my game start automatically. I plan to add a menu strip where the player has access to the ability to stop and start the game, I also plan to add royalty free music into the game, the menu strip will allow to stop and play music if the player desires. I need to drag a menu strip onto the form and add the buttons "begin adventure" (start game) and stop to end it, I will then add the option "music" which will drop down into two buttons, on and off, and when double clicking each tag I need to add this code:
+
+ * private void mnuStart_Click(object sender, EventArgs e)
+*         {
+*             score = 0;
+*             lblScore.Text = score.ToString();
+*             lives = int.Parse(txtLives.Text);// pass lives entered from textbox to lives variable
+*             tmrSkeleton.Enabled = true;
+*             tmrKnight.Enabled = true;
 
 
+*         }
 
+*         private void mnuStop_Click(object sender, EventArgs e)
+*         {
+*             tmrKnight.Enabled = false;
+*             tmrSkeleton.Enabled = false;
 
+*         }
+
+When adding music to my game I first need to declare it under the declarations then double click my on and off buttons to receive the code below, I then need to move my wav file into the debug folder. And after testing I can say the music is a success and the player can choose to start and stop the music player at any point during the game.
+
+*  private void onToolStripMenuItem_Click(object sender, EventArgs e)
+*         {
+*             System.Media.SoundPlayer player = new System.Media.SoundPlayer("epic.wav");
+*             player.Play();
+*         }
+
+*         private void offToolStripMenuItem_Click(object sender, EventArgs e)
+*         {
+*             System.Media.SoundPlayer player = new System.Media.SoundPlayer("epic.wav");
+*             player.Stop();  
+*         }
+
+When the form loads I want to see the game instructions and to be able to enter my name, as we see from my planning layout at the beginning, to do this I need to double click the form to get the forms load out event and add this code:
+
+*  private void FrmDungeonAdventure_Load(object sender, EventArgs e)
+*         {
+*             tmrKnight.Enabled = false;
+*             tmrSkeleton.Enabled = false;
+*             lives = int.Parse(txtLives.Text);// pass lives entered from textbox to lives variable
+*             MessageBox.Show("Use the arrow keys to move your knight. \nDon't get hit by the evil skeletons! \nEvery skeleton that gets past scores a point. \nIf a skeleton hits a knight a life is lost! \n \nEnter your Name and click begin adventure to start your quest", "Game Instructions");
+*             txtName.Focus();
+*             
+*             
+*         }
+
+After much trial and error my game is complete, and I have produced my games final layout, everything in my plan has been fulfilled and my program works to expectations. Here is my games final layout:
+
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure.PNG)
 
