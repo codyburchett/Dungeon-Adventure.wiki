@@ -82,11 +82,24 @@ And the from code. Now if I run my program we can see both the knight and skelet
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_FormDrawing.PNG)
 
 
+The next step is to move the skeleton across the game panel, to do this I need to add a timer to the form called TmrSkeleton, my plan is to move the enemy’s across the game panel at a random speed and to increase the speed as the player progresses I have set the interval property of the timer to 100ms and enabled the timer (Enabled = true) I now need double click the timer and add the appropriate code to the TmrSkeleton tick event. But first to make the enemy move across the panel at a random speed I need to declare the variable speed in the declarations. (I also need to make sure once the enemy reaches the end it gets placed back at the start) Here is my tick event code:
+
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightFormMovementSkeleton.PNG)
+
+I now need to make sure that once each Skeleton reaches the end of the game panel they will then reappear back at the beginning, to do this I will need to move the skeleton to a new location when it reaches a certain point. I can do this in the skeletons class by adding this code:
+
+skeletonRec.Location = new Point(x, y);
+if (skeletonRec.Location.X > 500)
+       {
+                score += 1;// add 1 to score when skeleton reaches end of panel
+                x = 0;
+                skeletonRec.Location = new Point(x, y);
+       }
+
+Now when a Skeleton reaches the end of the panel it will be moved back to the beginning and a point will be added to the score. After running the game I can see that the game runs smoothly and all Skeleton move across the PnlGame area as predicted. 
 
 
 
-
-The next step is to move the skeleton across the game panel, to do this I need to add a timer to the form called TmrSkeleton, my plan is to move the enemy’s across the game panel at a random speed and to increase the speed as the player progresses I have set the interval property of the timer to 100ms and enabled the timer (Enabled = true) I now need double click the timer and add the appropriate code to the TmrSkeleton tick event. But first to make the enemy move across the panel at a random speed I need to declare the variable speed in the declarations. (I also need to make sure once the enemy reaches the end it gets placed back at the start)
 
 
 
