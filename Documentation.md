@@ -9,10 +9,15 @@ When creating my game I first need to create my characters. The enemy in my game
 When it comes to moving my character my program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. (This will enable smooth movement using the arrow keys.) This is what I plan do to: (note: all lines of code that begin with two slashes // means the that code will contain comments)
 
 Set up (initialization)
+
 //Declare the variables to be used
+
 Graphics object: g needed to draw on
+
 Image: knight, Cyclopes
+
 Integers: score, lives
+
 Integers: x, y (position of a Rectangle containing Skeleton image); width (of rectangle), height (of rectangle)
 
 //Set up Image and Rectangle objects 
