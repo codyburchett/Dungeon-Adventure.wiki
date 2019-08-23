@@ -63,7 +63,9 @@ If lives =0 Then
 Stop the game //stop timers
 Display “Game Over”
 
-Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. 
+Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. Here is my games layout:
+
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_Layout.PNG)
 
 
 
