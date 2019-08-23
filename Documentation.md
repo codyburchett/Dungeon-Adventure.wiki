@@ -8,60 +8,60 @@ When creating my game I first need to create my characters. The enemy in my game
 
 When it comes to moving my character my program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. (This will enable smooth movement using the arrow keys.) This is what I plan do to: (note: all lines of code that begin with two slashes // means the that code will contain comments)
 
-* Set up (initialization)
-* //Declare the variables to be used
-* Graphics object: g needed to draw on
-* Image: knight, Cyclopes
-* Integers: score, lives
-* Integers: x, y (position of a Rectangle containing Skeleton image); width (of rectangle), height (of rectangle)
+Set up (initialization)
+//Declare the variables to be used
+Graphics object: g needed to draw on
+Image: knight, Cyclopes
+Integers: score, lives
+Integers: x, y (position of a Rectangle containing Skeleton image); width (of rectangle), height (of rectangle)
 
-* //Set up Image and Rectangle objects 
-* Knight
-*             
-* On Startup (When Form Loads)
-* Display the instructions for game starts
-* Display lives 
+//Set up Image and Rectangle objects
+Knight
 
-* Start (MnuStart)
-* Set score to 0
-* Enable the timers to start the game
+On Startup (When Form Loads)
+Display the instructions for game starts
+Display lives
 
-* Paint (PnlGame_Paint)
-* Draw the Skeleton in PnlGame
-* Draw the knight 
+Start (MnuStart)
+Set score to 0
+Enable the timers to start the game
 
-* Timer (TmrSkeleton)
-* //code in here is repeated every tick of the timer
-* // Move Cyclopes randomly across the screen
-* Add a random number to each Skeleton X value (area.X)
-* Redraw PnlGame
-* If a Skeleton reaches the end of the screen then	
-* Add 1 to the Score
-* Place Skeleton back at the start of PnlGame
-* End if lives = 0
+Paint (PnlGame_Paint)
+Draw the Skeleton in PnlGame
+Draw the knight
 
-* Timer for Knight (TmrKnight)
-* If left arrow is pressed then move knight 5 to the left
-* If knight is too close to left of PnlGame Then
-* Keep knight in Game Area
+Timer (TmrSkeleton)
+//code in here is repeated every tick of the timer
+// Move Cyclopes randomly across the screen
+Add a random number to each Skeleton X value (area.X)
+Redraw PnlGame
+If a Skeleton reaches the end of the screen then
+Add 1 to the Score
+Place Skeleton back at the start of PnlGame
+End if lives = 0
 
-* If right arrow is pressed then move knight 5 to the right
-* If knight is too close to right of PnlGame Then
-* Keep knight in Game Area
+Timer for Knight (TmrKnight)
+If left arrow is pressed then move knight 5 to the left
+If knight is too close to left of PnlGame Then
+Keep knight in Game Area
 
-* If up arrow is pressed then move knight 5 to the top
-* If knight is too close to top of PnlGame Then
-* Keep knight in Game Area
+If right arrow is pressed then move knight 5 to the right
+If knight is too close to right of PnlGame Then
+Keep knight in Game Area
 
-* If down arrow is pressed then move knight 5 to the bottom
-* If knight is too close to bottom of PnlGame Then
-* Keep knight in Game Area
+If up arrow is pressed then move knight 5 to the top
+If knight is too close to top of PnlGame Then
+Keep knight in Game Area
 
-* If a Skeleton hits the knight then
-* Remove a life
-* If lives =0 Then
-* Stop the game //stop timers
-* Display “Game Over”
+If down arrow is pressed then move knight 5 to the bottom
+If knight is too close to bottom of PnlGame Then
+Keep knight in Game Area
+
+If a Skeleton hits the knight then
+Remove a life
+If lives =0 Then
+Stop the game //stop timers
+Display “Game Over”
 
 Now we can move on to the game itself. Firstly I need to load my custom made images into my games folder. (All characters and images used in my game were either made by myself using the Photoshop application or were free for commercial use.) To do this I moved all images to be used in the creation of my game to DungeonAdventure, bin and then into the debug folder. 
 
