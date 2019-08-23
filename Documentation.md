@@ -100,7 +100,9 @@ Now when a Skeleton reaches the end of the panel it will be moved back to the be
 
 The next step is to move my character around the screen, unlike the CSharp Dodge game I plan to have my character move in all directions rather than just side to side, or up and down. My program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. Initially I need to declare the boolean variable for the form, left, right, up and down, then I will go to the forms events and double click both the KeyDown and KeyUp events and add the appropriate code.
 
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightFormMovement2.PNG)
 
+![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure_KnightFormMovement.PNG)
 
 
 
