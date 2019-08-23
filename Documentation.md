@@ -88,15 +88,18 @@ The next step is to move the skeleton across the game panel, to do this I need t
 
 I now need to make sure that once each Skeleton reaches the end of the game panel they will then reappear back at the beginning, to do this I will need to move the skeleton to a new location when it reaches a certain point. I can do this in the skeletons class by adding this code:
 
-skeletonRec.Location = new Point(x, y);
-if (skeletonRec.Location.X > 500)
-       {
-                score += 1;// add 1 to score when skeleton reaches end of panel
-                x = 0;
-                skeletonRec.Location = new Point(x, y);
-       }
+* skeletonRec.Location = new Point(x, y);
+* if (skeletonRec.Location.X > 500)
+*        {
+*                 score += 1;// add 1 to score when skeleton reaches end of panel
+*                 x = 0;
+*                 skeletonRec.Location = new Point(x, y);
+*        }
 
 Now when a Skeleton reaches the end of the panel it will be moved back to the beginning and a point will be added to the score. After running the game I can see that the game runs smoothly and all Skeleton move across the PnlGame area as predicted. 
+
+The next step is to move my character around the screen, unlike the CSharp Dodge game I plan to have my character move in all directions rather than just side to side, or up and down. My program will need to scan for the KeyDown event to see whether the left, right, up and down key are being pressed down to move the player, and the Keyup event to check when the an arrow key is released. Initially I need to declare the boolean variable for the form, left, right, up and down, then I will go to the forms events and double click both the KeyDown and KeyUp events and add the appropriate code.
+
 
 
 
