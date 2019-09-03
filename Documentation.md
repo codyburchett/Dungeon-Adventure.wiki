@@ -1,3 +1,5 @@
+## Documentation
+
 Swebsate
 
 I have tasked with create a simple game for an audience of 7 year olds. I will plan, trial, test and develop my computer program using advanced programming techniques. I have chosen to name my game dungeon adventure, as it is a dungeon themed adventure game were the player is required to parry incoming creatures using the arrow keys to move left, right, up and down. The goal of the game is to survive for the longest time avoiding skeletons to gain points. The player is given five lives to begin with and after being hit by a monster the player will lose a life. If the player has no lives the player loses and the game will reset. If the player reaches a certain number of points the game will start to become increasingly more difficult. The image below is the first design of my games layout:
@@ -186,4 +188,17 @@ When the form loads I want to see the game instructions and to be able to enter 
 After much trial and error my game is complete, and I have produced my games final layout, everything in my plan has been fulfilled and my program works to expectations. Here is my games final layout:
 
 ![](https://github.com/codyburchett/Dungeon-Adventure/blob/Images/DungeonAdventure.PNG)
+
+## Implications
+
+
+Legal implications:
+To keep to copy right laws all images I have used such as my background was were free to use, others such as my skeleton and knight were made by myself using the photoshop application. All music used in my game were from Bensound.com, a website that provides royalty free music.
+
+Usability:
+I have made sure that my game is easy for the user to become familiar with my user interface, every button is clearly labeled are easy to read and comprehend. upon opening my game the user is greeted with game instructions on how to start, stop and play the game. My instruction makes it easy for users to understand and achieve the objective, upon entering users are instructed to enter their name and press "begin adventure" to start the game. Once the player runs out of lives the game stops and the user is presented with a message that reads "game over"
+
+Functionality:
+When starting my game it opens with ease and loads quickly. I have made sure that my game contains no bugs, glitches and works smoothly. All buttons work just as intended and my game faces no issues.
+
 
